@@ -1,0 +1,1136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Puck's Grill on Wheels — Premium food truck & diner serving the best burgers, Philly cheesesteaks, tacos & more. Order online for pickup, dine-in or curbside." />
+  <title>Puck's Grill on Wheels | Fresh • Fast • Delicious</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     LOADING SPINNER
+══════════════════════════════════════ -->
+<div id="loading-spinner">
+  <div class="spinner-ring"></div>
+  <span class="spinner-logo">PG</span>
+</div>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="nav-brand">
+    <div class="nav-logo-circle">PG</div>
+    <div class="nav-brand-name">
+      Puck's Grill
+      <span>on Wheels</span>
+    </div>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#featured">Menu</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="dark-toggle" title="Toggle dark/light mode">
+      <i class="fas fa-sun"></i>
+    </button>
+    <button class="cart-btn ripple-effect" aria-label="Open cart">
+      <i class="fas fa-shopping-cart"></i>
+      <span>Cart</span>
+      <span class="cart-badge" id="cart-count">0</span>
+    </button>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav">
+  <a href="#home">🏠 Home</a>
+  <a href="#about">ℹ️ About Us</a>
+  <a href="#featured">🍔 Featured</a>
+  <a href="#menu">📋 Full Menu</a>
+  <a href="#reviews">⭐ Reviews</a>
+  <a href="#gallery">🖼️ Gallery</a>
+  <a href="#contact">📍 Contact</a>
+</div>
+
+<!-- ══════════════════════════════════════
+     HERO SECTION
+══════════════════════════════════════ -->
+<section class="hero-section" id="home">
+  <!-- Background -->
+  <div class="hero-bg-image"></div>
+  <div class="hero-overlay"></div>
+
+  <!-- Particles canvas -->
+  <div class="hero-particles">
+    <canvas id="hero-canvas" style="width:100%;height:100%;display:block;"></canvas>
+  </div>
+
+  <div class="hero-content">
+    <!-- Left Text -->
+    <div class="hero-text">
+      <div class="hero-badge">
+        <i class="fas fa-truck"></i>
+        Food Truck & Diner
+      </div>
+
+      <h1 class="hero-title">
+        <span class="brand-red">Puck's</span> Grill
+        <span class="brand-gold">on Wheels</span>
+      </h1>
+
+      <p class="hero-tagline">
+        Fresh <span>•</span> Fast <span>•</span> Delicious
+      </p>
+
+      <p class="hero-desc">
+        From juicy smash burgers to authentic Philly cheesesteaks — we bring
+        bold street-food flavors straight to you. Every bite is crafted with
+        fresh ingredients and tons of love.
+      </p>
+
+      <div class="hero-cta">
+        <button class="btn-primary ripple-effect" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+          <i class="fas fa-utensils"></i> Order Now
+        </button>
+        <button class="btn-secondary ripple-effect" onclick="document.getElementById('featured').scrollIntoView({behavior:'smooth'})">
+          <i class="fas fa-book-open"></i> View Menu
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num grad-anim" data-count="12" data-suffix="+">0+</div>
+          <div class="stat-label">Years Serving</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num grad-anim" data-count="25000" data-suffix="+">0+</div>
+          <div class="stat-label">Happy Customers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num grad-anim" data-count="40" data-suffix="+">0+</div>
+          <div class="stat-label">Menu Items</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num grad-anim" data-count="4" data-suffix=".9★">0★</div>
+          <div class="stat-label">Avg Rating</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Visual -->
+    <div class="hero-visual">
+      <div class="hero-img-main">
+        <img
+          src="https://images.pexels.com/photos/20854973/pexels-photo-20854973.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+          alt="Juicy gourmet burgers"
+          loading="eager"
+        />
+      </div>
+      <div class="hero-img-badge">
+        <span class="badge-icon">🏆</span>
+        <div class="badge-text">
+          <strong>Best Food Truck</strong>
+          <span>Award 2024 — City Choice</span>
+        </div>
+      </div>
+      <div class="hero-float-card">
+        <div class="float-stars">⭐⭐⭐⭐⭐</div>
+        <div class="float-text">4.9 / 5.0 Rating</div>
+        <div class="float-sub">Based on 2,400+ reviews</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll Down</span>
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ABOUT SECTION
+══════════════════════════════════════ -->
+<section class="about-section" id="about">
+  <div class="about-grid">
+    <!-- Image Column -->
+    <div class="about-img-wrap reveal-left">
+      <div class="about-img-main">
+        <img
+          src="https://images.pexels.com/photos/5793772/pexels-photo-5793772.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200"
+          alt="Puck's Grill food truck"
+          loading="lazy"
+        />
+      </div>
+      <div class="about-img-accent">
+        <img
+          src="https://images.pexels.com/photos/27668685/pexels-photo-27668685.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=280"
+          alt="Burgers ready to serve"
+          loading="lazy"
+        />
+      </div>
+      <div class="about-experience">
+        <div class="exp-num">12+</div>
+        <div class="exp-text">Years of<br>Excellence</div>
+      </div>
+    </div>
+
+    <!-- Text Column -->
+    <div class="about-content reveal-right">
+      <div class="section-header" style="text-align:left;margin-bottom:28px;">
+        <div class="section-pill">Our Story</div>
+        <h2 class="section-title">Born on the Streets,<br>Made for <em>Everyone</em></h2>
+        <div class="section-divider" style="margin-left:0;"></div>
+      </div>
+
+      <p class="about-intro">
+        What started as a single food truck rolling through downtown streets has grown into
+        a beloved community staple. Puck's Grill on Wheels was founded with one mission:
+        to serve restaurant-quality comfort food at street-food speed. Every burger is smashed
+        to order, every Philly is loaded with premium steak, and every taco is a fiesta in a shell.
+        We're proud to be family-owned, locally loved, and absolutely committed to flavor.
+      </p>
+
+      <div class="about-features">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-seedling"></i></div>
+          <h4>Fresh Ingredients</h4>
+          <p>Locally sourced produce and premium meats delivered daily — no freezer shortcuts.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+          <h4>Lightning Fast</h4>
+          <p>Order online or walk up — your food is hot and ready in under 10 minutes.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-heart"></i></div>
+          <h4>Family Owned</h4>
+          <p>Every meal is made with the care and passion of a real family kitchen.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i class="fas fa-fire"></i></div>
+          <h4>Best Burgers & Phillys</h4>
+          <p>Award-winning smash burgers & authentic Philly cheesesteaks that keep you coming back.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FEATURED MEALS
+══════════════════════════════════════ -->
+<section class="featured-section" id="featured">
+  <div class="section-header reveal">
+    <div class="section-pill">Fan Favorites</div>
+    <h2 class="section-title">Our <em>Featured</em> Meals</h2>
+    <p class="section-sub">Handpicked crowd-pleasers made fresh every single day. Add to cart and order in minutes.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="featured-grid">
+
+    <!-- Card 1: Classic Burger -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <span class="meal-badge popular">Popular</span>
+        <img src="https://images.pexels.com/photos/1474974/pexels-photo-1474974.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Classic Burger" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Classic Smash Burger</div>
+        <div class="meal-desc">Double smash patty, American cheese, shredded lettuce, tomato, pickles & Puck's secret sauce on a brioche bun.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$9.99</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.9 (820)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'burger-classic','Classic Smash Burger',9.99,'https://images.pexels.com/photos/1474974/pexels-photo-1474974.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 2: Bacon Cheeseburger -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <span class="meal-badge">Bestseller</span>
+        <img src="https://images.pexels.com/photos/20832613/pexels-photo-20832613.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Bacon Cheeseburger" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Bacon Cheeseburger</div>
+        <div class="meal-desc">Crispy smoked bacon, double cheddar, caramelised onions & chipotle mayo. The ultimate indulgence.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$12.49</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.8 (650)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'burger-bacon','Bacon Cheeseburger',12.49,'https://images.pexels.com/photos/20832613/pexels-photo-20832613.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 3: Steak Philly -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <span class="meal-badge popular">Popular</span>
+        <img src="https://images.pexels.com/photos/28525149/pexels-photo-28525149.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Steak Philly Cheesesteak" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Steak Philly Cheesesteak</div>
+        <div class="meal-desc">Shaved ribeye steak, sautéed peppers & onions, provolone cheese on a toasted hoagie roll. A Philly classic.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$13.99</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 5.0 (1.1K)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'philly-steak','Steak Philly Cheesesteak',13.99,'https://images.pexels.com/photos/28525149/pexels-photo-28525149.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 4: Chicken Philly -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <img src="https://images.pexels.com/photos/30350297/pexels-photo-30350297.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Chicken Philly" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Chicken Philly</div>
+        <div class="meal-desc">Sliced grilled chicken, green peppers, onions, mushrooms & melted cheese on a hoagie. Light but loaded.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$12.49</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.7 (490)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'philly-chicken','Chicken Philly',12.49,'https://images.pexels.com/photos/30350297/pexels-photo-30350297.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 5: Steak Tacos -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <span class="meal-badge popular">Popular</span>
+        <img src="https://images.pexels.com/photos/3264572/pexels-photo-3264572.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Steak Tacos" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Steak Tacos (3pc)</div>
+        <div class="meal-desc">Three soft corn tortillas packed with seasoned carne asada, fresh pico, cilantro, lime crema & jalapeño.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$11.99</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.9 (730)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'tacos-steak','Steak Tacos (3pc)',11.99,'https://images.pexels.com/photos/3264572/pexels-photo-3264572.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 6: Bacon Cheese Fries -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <span class="meal-badge">Must Try</span>
+        <img src="https://images.pexels.com/photos/21823086/pexels-photo-21823086.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Bacon Cheese Fries" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Bacon Cheese Fries</div>
+        <div class="meal-desc">Golden crinkle-cut fries smothered in house cheese sauce, crispy bacon bits & a drizzle of ranch. Pure bliss.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$7.99</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.8 (910)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'fries-bacon','Bacon Cheese Fries',7.99,'https://images.pexels.com/photos/21823086/pexels-photo-21823086.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 7: Hot Dog -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <img src="https://images.pexels.com/photos/25388987/pexels-photo-25388987.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Classic Hot Dog" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Puck's Signature Hot Dog</div>
+        <div class="meal-desc">Snap-back all-beef frank on a toasted bun with yellow mustard, relish, diced onions & sport peppers.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$6.49</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.7 (380)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'hotdog','Puck\'s Signature Hot Dog',6.49,'https://images.pexels.com/photos/25388987/pexels-photo-25388987.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+    <!-- Card 8: Chicken Wings -->
+    <div class="meal-card reveal">
+      <div class="meal-img-wrap">
+        <span class="meal-badge popular">Hot 🔥</span>
+        <img src="https://images.pexels.com/photos/9650084/pexels-photo-9650084.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400" alt="Chicken Wings" loading="lazy" />
+      </div>
+      <div class="meal-body">
+        <div class="meal-title">Chicken Wings (8pc)</div>
+        <div class="meal-desc">Crispy deep-fried wings tossed in your choice of buffalo, honey-garlic or smoky BBQ. Served with ranch.</div>
+        <div class="meal-footer">
+          <span class="meal-price">$12.99</span>
+          <span class="meal-rating"><i class="fas fa-star"></i> 4.9 (1.2K)</span>
+        </div>
+        <button class="meal-add-btn ripple-effect" onclick="handleAddToCart(this,'wings','Chicken Wings (8pc)',12.99,'https://images.pexels.com/photos/9650084/pexels-photo-9650084.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=400')">
+          <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FULL MENU
+══════════════════════════════════════ -->
+<section class="menu-section" id="menu">
+  <div class="menu-inner">
+    <div class="section-header reveal">
+      <div class="section-pill">Full Menu</div>
+      <h2 class="section-title">Everything We <em>Serve</em></h2>
+      <p class="section-sub">Filter by category and add your favourites directly to your cart.</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Filters -->
+    <div class="menu-filters reveal">
+      <button class="filter-btn active" data-filter="all"><i class="fas fa-th"></i> All</button>
+      <button class="filter-btn" data-filter="burgers"><i class="fas fa-hamburger"></i> Burgers</button>
+      <button class="filter-btn" data-filter="sandwiches"><i class="fas fa-sandwich"></i> Sandwiches</button>
+      <button class="filter-btn" data-filter="tacos"><i class="fas fa-pepper-hot"></i> Tacos</button>
+      <button class="filter-btn" data-filter="fries"><i class="fas fa-utensils"></i> Fries & Sides</button>
+      <button class="filter-btn" data-filter="drinks"><i class="fas fa-glass-water"></i> Drinks</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-grid">
+
+      <!-- Burgers -->
+      <div class="menu-item" data-category="burgers">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/1474974/pexels-photo-1474974.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Classic Smash Burger" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Classic Smash Burger</div>
+          <div class="menu-item-desc">Double smash, American cheese, lettuce, tomato, secret sauce.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$9.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'burger-classic','Classic Smash Burger',9.99,'https://images.pexels.com/photos/1474974/pexels-photo-1474974.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="burgers">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/20832613/pexels-photo-20832613.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Bacon Cheeseburger" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Bacon Cheeseburger</div>
+          <div class="menu-item-desc">Smoked bacon, double cheddar, caramelised onions & chipotle mayo.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$12.49</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'burger-bacon','Bacon Cheeseburger',12.49,'https://images.pexels.com/photos/20832613/pexels-photo-20832613.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="burgers">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/27668685/pexels-photo-27668685.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Mushroom Swiss Burger" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Mushroom Swiss Burger</div>
+          <div class="menu-item-desc">Sautéed mushrooms, Swiss cheese, truffle aioli & arugula.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$11.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'burger-mushroom','Mushroom Swiss Burger',11.99,'https://images.pexels.com/photos/27668685/pexels-photo-27668685.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="burgers">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/20854973/pexels-photo-20854973.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Puck's Double Stack" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Puck's Double Stack</div>
+          <div class="menu-item-desc">Two 4oz smash patties, double American, special sauce & pickled jalapeños.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$14.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'burger-double','Puck\'s Double Stack',14.99,'https://images.pexels.com/photos/20854973/pexels-photo-20854973.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sandwiches -->
+      <div class="menu-item" data-category="sandwiches">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/28525149/pexels-photo-28525149.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Steak Philly Cheesesteak" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Steak Philly Cheesesteak</div>
+          <div class="menu-item-desc">Shaved ribeye, sautéed peppers & onions, provolone on hoagie.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$13.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'philly-steak','Steak Philly Cheesesteak',13.99,'https://images.pexels.com/photos/28525149/pexels-photo-28525149.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="sandwiches">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/30350297/pexels-photo-30350297.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Chicken Philly" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Chicken Philly</div>
+          <div class="menu-item-desc">Grilled chicken, peppers, onions, mushrooms & melted cheese.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$12.49</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'philly-chicken','Chicken Philly',12.49,'https://images.pexels.com/photos/30350297/pexels-photo-30350297.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="sandwiches">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/16444388/pexels-photo-16444388.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Hot Dog" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Signature Hot Dog</div>
+          <div class="menu-item-desc">All-beef frank, mustard, relish, onions & sport peppers on toasted bun.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$6.49</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'hotdog','Signature Hot Dog',6.49,'https://images.pexels.com/photos/16444388/pexels-photo-16444388.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tacos -->
+      <div class="menu-item" data-category="tacos">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/3264572/pexels-photo-3264572.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Steak Tacos" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Steak Tacos (3pc)</div>
+          <div class="menu-item-desc">Carne asada, pico de gallo, cilantro & lime crema on corn tortillas.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$11.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'tacos-steak','Steak Tacos (3pc)',11.99,'https://images.pexels.com/photos/3264572/pexels-photo-3264572.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="tacos">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/2087748/pexels-photo-2087748.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Chicken Tacos" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Chicken Tacos (3pc)</div>
+          <div class="menu-item-desc">Grilled chicken, avocado salsa, pickled cabbage & chipotle crema.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$10.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'tacos-chicken','Chicken Tacos (3pc)',10.99,'https://images.pexels.com/photos/2087748/pexels-photo-2087748.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="tacos">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/36498703/pexels-photo-36498703.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Street Tacos" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Street Tacos Trio</div>
+          <div class="menu-item-desc">Al pastor, chorizo & carnitas — a festival of flavors in every bite.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$12.49</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'tacos-street','Street Tacos Trio',12.49,'https://images.pexels.com/photos/36498703/pexels-photo-36498703.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fries & Sides -->
+      <div class="menu-item" data-category="fries">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/21823086/pexels-photo-21823086.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Bacon Cheese Fries" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Bacon Cheese Fries</div>
+          <div class="menu-item-desc">Crinkle fries, house cheese sauce, crispy bacon & ranch drizzle.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$7.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'fries-bacon','Bacon Cheese Fries',7.99,'https://images.pexels.com/photos/21823086/pexels-photo-21823086.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="fries">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/9574954/pexels-photo-9574954.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Loaded Fries" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Loaded BBQ Fries</div>
+          <div class="menu-item-desc">Golden fries piled with pulled pork, BBQ sauce, jalapeños & cheese.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$9.49</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'fries-bbq','Loaded BBQ Fries',9.49,'https://images.pexels.com/photos/9574954/pexels-photo-9574954.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="fries">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/6941025/pexels-photo-6941025.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Onion Rings" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Onion Rings (12pc)</div>
+          <div class="menu-item-desc">Hand-battered golden rings with a crunchy coating. Served with dipping sauce.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$6.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'onion-rings','Onion Rings (12pc)',6.99,'https://images.pexels.com/photos/6941025/pexels-photo-6941025.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="fries">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/10648394/pexels-photo-10648394.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Chicken Wings" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Chicken Wings (8pc)</div>
+          <div class="menu-item-desc">Buffalo, honey-garlic or smoky BBQ. Served with blue cheese ranch.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$12.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'wings','Chicken Wings (8pc)',12.99,'https://images.pexels.com/photos/10648394/pexels-photo-10648394.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-item" data-category="drinks">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/7703248/pexels-photo-7703248.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Fountain Drinks" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Fountain Drinks</div>
+          <div class="menu-item-desc">Coke, Diet Coke, Sprite, Lemonade or Iced Tea. Free refills in-store.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$2.49</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'drink-fountain','Fountain Drink',2.49,'https://images.pexels.com/photos/7703248/pexels-photo-7703248.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+        <div class="menu-item-img"><img src="https://images.pexels.com/photos/34406492/pexels-photo-34406492.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350" alt="Premium Shakes" loading="lazy" /></div>
+        <div class="menu-item-body">
+          <div class="menu-item-name">Premium Milkshake</div>
+          <div class="menu-item-desc">Thick hand-spun shakes — Vanilla, Chocolate, Strawberry or Oreo Crunch.</div>
+          <div class="menu-item-footer">
+            <span class="menu-item-price">$5.99</span>
+            <button class="menu-item-add ripple-effect" onclick="handleAddToCart(this,'drink-shake','Premium Milkshake',5.99,'https://images.pexels.com/photos/34406492/pexels-photo-34406492.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=170&w=350')"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /menu-grid -->
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     REVIEWS
+══════════════════════════════════════ -->
+<section class="reviews-section" id="reviews">
+  <div class="section-header reveal">
+    <div class="section-pill">Testimonials</div>
+    <h2 class="section-title">What Our <em>Guests</em> Say</h2>
+    <p class="section-sub">Real words from real fans — we're proud of every single review.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="reviews-slider-wrap" style="max-width:860px;margin:0 auto;">
+    <div class="reviews-track">
+
+      <!-- Review 1 -->
+      <div class="review-card" style="position:relative;">
+        <span class="review-quote">"</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">
+          "I've eaten at food trucks across three states and Puck's Grill is hands-down the best.
+          The Steak Philly is absolutely insane — crispy hoagie, perfectly seasoned ribeye, and
+          the cheese just melts right in. I drive 20 minutes out of my way every week just for it!"
+        </p>
+        <div class="review-avatar">M</div>
+        <div class="review-name">Marcus J.</div>
+        <div class="review-role">Foodie & Local Legend — Chicago, IL</div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="review-card" style="position:relative;">
+        <span class="review-quote">"</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">
+          "My kids refuse to eat anywhere else now — thanks Puck! 😂 The Classic Smash Burger
+          is perfectly crispy, juicy and that secret sauce is EVERYTHING. The Bacon Cheese Fries
+          are unreal. Service was super fast and the staff is genuinely the nicest team around."
+        </p>
+        <div class="review-avatar">S</div>
+        <div class="review-name">Sarah M.</div>
+        <div class="review-role">Mom of Three & Regular Customer</div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="review-card" style="position:relative;">
+        <span class="review-quote">"</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">
+          "As a chef myself, I have high standards — Puck's absolutely delivers. The steak tacos
+          use proper seasoning and real corn tortillas. Fresh, bold, and affordable. I always recommend
+          them to anyone visiting the area. This food truck deserves every award it gets!"
+        </p>
+        <div class="review-avatar">R</div>
+        <div class="review-name">Rafael C.</div>
+        <div class="review-role">Executive Chef & Food Critic</div>
+      </div>
+
+      <!-- Review 4 -->
+      <div class="review-card" style="position:relative;">
+        <span class="review-quote">"</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">
+          "Ordered online for the first time using curbside pickup — pulled up, food was ready,
+          everything was piping hot and perfectly packaged. The Chicken Wings are legendary.
+          The ordering process is so smooth. This is what modern street food should look like!"
+        </p>
+        <div class="review-avatar">T</div>
+        <div class="review-name">Tamika W.</div>
+        <div class="review-role">Tech Professional & First-Time Customer</div>
+      </div>
+
+    </div>
+
+    <!-- Controls -->
+    <div class="slider-controls">
+      <button class="slider-btn" id="slider-prev"><i class="fas fa-chevron-left"></i></button>
+      <div class="slider-dots">
+        <span class="slider-dot active"></span>
+        <span class="slider-dot"></span>
+        <span class="slider-dot"></span>
+        <span class="slider-dot"></span>
+      </div>
+      <button class="slider-btn" id="slider-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     GALLERY
+══════════════════════════════════════ -->
+<section class="gallery-section" id="gallery">
+  <div class="section-header reveal">
+    <div class="section-pill">Food Gallery</div>
+    <h2 class="section-title">Feast Your <em>Eyes</em></h2>
+    <p class="section-sub">Every photo is a promise — this is what lands on your tray.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="gallery-grid" style="max-width:1200px;margin:0 auto;">
+
+    <div class="gallery-item span-2-h reveal">
+      <img src="https://images.pexels.com/photos/11655727/pexels-photo-11655727.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=440&w=1200" alt="Food truck at night" loading="lazy" />
+      <div class="gallery-overlay"><span>🚚 The Truck at Night</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+    <div class="gallery-item span-2-v reveal">
+      <img src="https://images.pexels.com/photos/28525149/pexels-photo-28525149.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=460&w=600" alt="Philly Cheesesteak" loading="lazy" />
+      <div class="gallery-overlay"><span>🥩 Philly Cheesesteak</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="https://images.pexels.com/photos/1474974/pexels-photo-1474974.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=220&w=600" alt="Classic Burger" loading="lazy" />
+      <div class="gallery-overlay"><span>🍔 Smash Burger</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="https://images.pexels.com/photos/3264572/pexels-photo-3264572.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=220&w=600" alt="Steak Tacos" loading="lazy" />
+      <div class="gallery-overlay"><span>🌮 Steak Tacos</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="https://images.pexels.com/photos/9650084/pexels-photo-9650084.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=220&w=600" alt="Chicken Wings" loading="lazy" />
+      <div class="gallery-overlay"><span>🍗 Crispy Wings</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+    <div class="gallery-item reveal">
+      <img src="https://images.pexels.com/photos/21823086/pexels-photo-21823086.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=220&w=600" alt="Bacon Cheese Fries" loading="lazy" />
+      <div class="gallery-overlay"><span>🍟 Bacon Cheese Fries</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+    <div class="gallery-item span-2-h reveal">
+      <img src="https://images.pexels.com/photos/31131430/pexels-photo-31131430.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=220&w=1200" alt="Burgers being made" loading="lazy" />
+      <div class="gallery-overlay"><span>👨‍🍳 Made Fresh Every Day</span></div>
+      <div class="gallery-zoom"><i class="fas fa-search-plus"></i></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section class="contact-section" id="contact">
+  <div class="section-header reveal">
+    <div class="section-pill">Find Us</div>
+    <h2 class="section-title">Get In <em>Touch</em></h2>
+    <p class="section-sub">We're easy to find, easy to reach and always happy to hear from you.</p>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="contact-inner">
+    <!-- Contact Info -->
+    <div>
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <div>
+          <h4>Our Location</h4>
+          <p>1247 South Wabash Ave<br>Chicago, IL 60605<br>Corner of Wabash & Roosevelt</p>
+        </div>
+      </div>
+
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <div>
+          <h4>Call Us</h4>
+          <p>(312) 555-0147<br>For orders, catering & events</p>
+        </div>
+      </div>
+
+      <div class="contact-card reveal">
+        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+        <div>
+          <h4>Email</h4>
+          <p>hello@pucksgrill.com<br>We reply within 2 hours</p>
+        </div>
+      </div>
+
+      <div class="hours-card reveal">
+        <h4><i class="fas fa-clock"></i> Opening Hours</h4>
+        <div class="hours-row today">
+          <span class="day">Monday – Friday</span>
+          <span class="time">10:30 AM – 10:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="day">Saturday</span>
+          <span class="time">9:00 AM – 11:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="day">Sunday</span>
+          <span class="time">11:00 AM – 9:00 PM</span>
+        </div>
+        <div class="hours-row">
+          <span class="day">Public Holidays</span>
+          <span class="time">Check social media</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-container reveal-right">
+      <div class="map-placeholder">
+        <i class="fas fa-map-marker-alt map-pin-anim"></i>
+        <h4>Puck's Grill on Wheels</h4>
+        <p>1247 South Wabash Ave<br>Chicago, IL 60605</p>
+        <a href="https://maps.google.com/?q=1247+S+Wabash+Ave+Chicago+IL" target="_blank" rel="noopener" style="margin-top:8px;">
+          <button class="btn-primary ripple-effect" style="font-size:.85rem;padding:12px 24px;margin-top:12px;">
+            <i class="fas fa-directions"></i> Get Directions
+          </button>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="footer" id="footer">
+  <div class="footer-grid">
+    <!-- Brand -->
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-logo-circle">PG</div>
+        <div class="footer-logo-text">
+          Puck's Grill on Wheels
+          <span>Fresh · Fast · Delicious</span>
+        </div>
+      </div>
+      <p class="footer-desc">
+        Your neighborhood food truck & diner serving premium street food
+        since 2012. Family owned, community loved. Come hungry, leave happy.
+      </p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-link" aria-label="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" class="social-link" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+        <li><a href="#featured"><i class="fas fa-chevron-right"></i> Featured Meals</a></li>
+        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Full Menu</a></li>
+        <li><a href="#reviews"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+        <li><a href="#gallery"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h4>Our Services</h4>
+      <ul>
+        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Online Ordering</a></li>
+        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Curbside Pickup</a></li>
+        <li><a href="#menu"><i class="fas fa-chevron-right"></i> Dine In</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Catering Events</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Private Parties</a></li>
+        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Food Truck Hire</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col">
+      <h4>Newsletter</h4>
+      <form class="newsletter-form" id="newsletter-form">
+        <p class="newsletter-desc">
+          Get weekly specials, new menu drops & exclusive coupons straight to your inbox.
+        </p>
+        <div class="newsletter-input-wrap">
+          <input type="email" class="newsletter-input" placeholder="your@email.com" required />
+          <button type="submit" class="newsletter-submit"><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom" style="padding-bottom:28px;">
+    <p class="footer-copy">
+      &copy; 2025 <span>Puck's Grill on Wheels</span>. All Rights Reserved.
+    </p>
+    <p class="footer-love">
+      Made with <i class="fas fa-heart"></i> for real food lovers
+    </p>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════
+     CART PANEL
+══════════════════════════════════════ -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<div class="cart-panel" id="cart-panel">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> Your Order</h3>
+    <button class="cart-close" id="cart-close"><i class="fas fa-times"></i></button>
+  </div>
+
+  <div class="cart-body">
+    <div class="cart-empty" id="cart-empty" style="display:flex;">
+      <i class="fas fa-shopping-basket"></i>
+      <p>Your cart is empty.<br>Add some delicious items!</p>
+    </div>
+    <div id="cart-items-container"></div>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-summary">
+      <div class="cart-summary-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+      <div class="cart-summary-row"><span>Tax (8%)</span><span id="cart-tax">$0.00</span></div>
+      <div class="cart-summary-row"><span>Service Fee</span><span id="cart-delivery">$0.00</span></div>
+      <div class="cart-summary-row total"><span>Total</span><span id="cart-total">$0.00</span></div>
+    </div>
+    <div class="cart-actions">
+      <button class="btn-checkout ripple-effect" id="cart-checkout">
+        <i class="fas fa-credit-card"></i> Proceed to Checkout
+      </button>
+      <button class="btn-clear" id="cart-clear">
+        <i class="fas fa-trash-alt"></i> Clear Cart
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     CHECKOUT MODAL
+══════════════════════════════════════ -->
+<div class="modal-overlay" id="checkout-modal">
+  <div style="position:fixed;inset:0;" id="checkout-overlay"></div>
+  <div class="modal-box" style="position:relative;z-index:1;">
+    <div class="modal-header">
+      <h3><i class="fas fa-receipt" style="color:var(--gold);margin-right:8px;"></i> Place Your Order</h3>
+      <button class="modal-close" id="checkout-close"><i class="fas fa-times"></i></button>
+    </div>
+
+    <form id="checkout-form">
+      <div class="modal-body">
+
+        <!-- Order Summary -->
+        <div style="background:rgba(244,180,0,.06);border:1px solid rgba(244,180,0,.2);border-radius:var(--radius-sm);padding:16px;margin-bottom:24px;">
+          <h4 style="font-size:.88rem;font-weight:700;color:var(--gold);margin-bottom:10px;"><i class="fas fa-list-ul"></i> Order Summary</h4>
+          <div id="order-summary-items"></div>
+          <div style="display:flex;justify-content:space-between;font-size:.9rem;font-weight:800;color:var(--white);margin-top:12px;padding-top:10px;border-top:1px solid rgba(255,255,255,.1);">
+            <span>Total (incl. tax & fee)</span>
+            <span style="color:var(--gold)" id="modal-total">$0.00</span>
+          </div>
+        </div>
+
+        <!-- Customer Info -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cust-name"><i class="fas fa-user"></i> Full Name *</label>
+            <input type="text" id="cust-name" class="form-input" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="cust-phone"><i class="fas fa-phone"></i> Phone Number *</label>
+            <input type="tel" id="cust-phone" class="form-input" placeholder="(312) 000-0000" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="cust-email"><i class="fas fa-envelope"></i> Email Address *</label>
+          <input type="email" id="cust-email" class="form-input" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="cust-address"><i class="fas fa-map-marker-alt"></i> Delivery Address</label>
+          <input type="text" id="cust-address" class="form-input" placeholder="123 Main St, City, State ZIP (optional)" />
+        </div>
+
+        <div class="form-group">
+          <label for="order-notes"><i class="fas fa-sticky-note"></i> Order Notes</label>
+          <textarea id="order-notes" class="form-input" rows="3" placeholder="Special requests, allergies, extra sauce…" style="resize:vertical;"></textarea>
+        </div>
+
+        <!-- Order Type -->
+        <div class="form-group">
+          <label><i class="fas fa-utensils"></i> Order Type</label>
+          <div class="radio-group">
+            <div class="radio-option selected">
+              <i class="fas fa-store"></i>
+              <input type="radio" name="order-type" value="pickup" checked>
+              <label>Pickup</label>
+            </div>
+            <div class="radio-option">
+              <i class="fas fa-chair"></i>
+              <input type="radio" name="order-type" value="dine-in">
+              <label>Dine In</label>
+            </div>
+            <div class="radio-option">
+              <i class="fas fa-car"></i>
+              <input type="radio" name="order-type" value="curbside">
+              <label>Curbside</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payment -->
+        <div class="form-group">
+          <label><i class="fas fa-credit-card"></i> Payment Method</label>
+          <div class="radio-group">
+            <div class="radio-option selected">
+              <i class="fas fa-money-bill-wave"></i>
+              <input type="radio" name="payment" value="cash" checked>
+              <label>Cash</label>
+            </div>
+            <div class="radio-option">
+              <i class="fas fa-credit-card"></i>
+              <input type="radio" name="payment" value="card">
+              <label>Card</label>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="modal-footer">
+        <button type="submit" class="btn-place-order ripple-effect">
+          <i class="fas fa-check-circle"></i> Place Order Now
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     SUCCESS MODAL
+══════════════════════════════════════ -->
+<div class="success-modal" id="success-modal">
+  <div class="success-box">
+    <div class="success-icon"><i class="fas fa-check"></i></div>
+    <h3>Order Received! 🎉</h3>
+    <p>Thank you! Your order has been received and is now being prepared fresh just for you.</p>
+    <p class="success-order-id" id="success-order-id">Order ID: PG-XXXXXX</p>
+    <p style="font-size:.82rem;margin-bottom:28px;">You'll receive a confirmation shortly. Estimated time: <strong style="color:var(--gold);">15–20 minutes</strong></p>
+    <button class="btn-success-close ripple-effect" onclick="closeSuccessModal()">
+      <i class="fas fa-thumbs-up"></i> Awesome, Thanks!
+    </button>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     TOAST NOTIFICATION
+══════════════════════════════════════ -->
+<div id="toast">
+  <i class="fas fa-bell toast-icon"></i>
+  <span class="toast-msg">Item added!</span>
+</div>
+
+<!-- ══════════════════════════════════════
+     BACK TO TOP
+══════════════════════════════════════ -->
+<button id="back-to-top" title="Back to top" aria-label="Back to top">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ══════════════════════════════════════
+     SCRIPT
+══════════════════════════════════════ -->
+<script src="script.js"></script>
+
+<!-- Inline patch to wire modal total & fix checkout overlay -->
+<script>
+  // Keep modal total in sync
+  const origOpen = window.openCheckoutModal;
+  window.openCheckoutModal = function () {
+    origOpen && origOpen();
+    const totalEl = document.getElementById('cart-total');
+    const modalTotalEl = document.getElementById('modal-total');
+    if (totalEl && modalTotalEl) modalTotalEl.textContent = totalEl.textContent;
+    // also re-render summary
+    if (typeof updateOrderSummary === 'function') updateOrderSummary();
+  };
+
+  // Clicking checkout-overlay background should close modal
+  document.getElementById('checkout-overlay')?.addEventListener('click', () => {
+    window.closeCheckoutModal && window.closeCheckoutModal();
+  });
+
+  // Expose updateOrderSummary globally
+  function updateOrderSummary() {
+    const el = document.getElementById('order-summary-items');
+    if (!el) return;
+    const cartData = JSON.parse(localStorage.getItem('pucks-cart') || '[]');
+    el.innerHTML = cartData.map(item =>
+      `<div style="display:flex;justify-content:space-between;font-size:.82rem;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07)">
+        <span style="color:rgba(255,255,255,.75)">${item.name} x${item.qty}</span>
+        <span style="color:var(--gold);font-weight:700">$${(item.price*item.qty).toFixed(2)}</span>
+      </div>`
+    ).join('');
+  }
+</script>
+</body>
+</html>
